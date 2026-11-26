@@ -1,0 +1,109 @@
+{
+  "theme": "light_and_dark",
+  "colors": {
+    "primary": {
+      "violet": "#6D28D9",
+      "indigo": "#4F46E5",
+      "indigo_light": "#818CF8",
+      "violet_light": "#A78BFA"
+    },
+    "background": {
+      "light": "#F8F9FC",
+      "dark": "#0F1117"
+    },
+    "surface": {
+      "light_primary": "#FFFFFF",
+      "light_secondary": "#F1F5F9",
+      "dark_primary": "#1E293B",
+      "dark_secondary": "#334155"
+    },
+    "text": {
+      "light_primary": "#0F172A",
+      "light_secondary": "#475569",
+      "dark_primary": "#F8FAFC",
+      "dark_secondary": "#CBD5E1"
+    },
+    "border": {
+      "light": "#E2E8F0",
+      "dark": "#334155"
+    }
+  },
+  "typography": {
+    "heading_font": "Plus Jakarta Sans, sans-serif",
+    "body_font": "Plus Jakarta Sans, sans-serif",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "h1": "text-4xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white",
+    "h2": "text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900 dark:text-white",
+    "h3": "text-xl sm:text-2xl font-semibold text-slate-900 dark:text-white",
+    "body": "text-base leading-relaxed text-slate-600 dark:text-slate-300"
+  },
+  "layout": {
+    "sidebar_width": "260px",
+    "border_radius": "rounded-2xl",
+    "spacing": "generous",
+    "container_padding": "p-6 sm:p-8"
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "sm": "shadow-sm",
+      "md": "shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)]",
+      "lg": "shadow-[0_8px_30px_-4px_rgba(0,0,0,0.08)]"
+    },
+    "borders": "1px solid border-slate-200 dark:border-slate-700",
+    "glassmorphism": "backdrop-blur-xl bg-white/70 dark:bg-slate-900/70 border border-white/20 dark:border-white/10"
+  },
+  "components": {
+    "button": "rounded-xl font-medium transition-transform hover:-translate-y-0.5 active:translate-y-0",
+    "button_primary": "bg-indigo-600 hover:bg-indigo-700 text-white shadow-md",
+    "button_secondary": "bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700",
+    "card": "bg-white dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700 shadow-sm p-6",
+    "input": "rounded-xl border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 focus:ring-2 focus:ring-indigo-500",
+    "stepper": "flex items-center space-x-2 text-sm font-medium"
+  },
+  "instructions_to_main_agent": [
+    "Install and use Plus Jakarta Sans as the primary font for both headings and body text.",
+    "Implement the guided stepper workflow for document upload to presentation generation.",
+    "Use a sidebar width of ~260px for the project dashboard and main application shell.",
+    "Ensure border radii for major elements (cards, modals) are 12-16px (rounded-xl to rounded-2xl).",
+    "Maintain clean, uncluttered interfaces inspired by Notion simplicity.",
+    "For the slide editor canvas, provide a left thumbnails sidebar, center canvas, and right properties panel (Canva editing style).",
+    "Incorporate the Generation Progress Tracker with clear step indicators.",
+    "Avoid excessive gradients and heavy shadows; stick to subtle drop shadows and flat/minimalist surfaces.",
+    "Use Shadcn UI components extensively and customize them to fit the `rounded-xl` and `indigo-600` primary styling.",
+    "Implement light and dark mode toggling."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. Make creative, distinctive frontends that surprise and delight.",
+    "Do not use dark colors as gradients. Dark colors look good when used independently.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for sticky headers and overlays.",
+    "You MUST NOT apply universal transition. Eg: transition: all. Always add transitions for specific interactive elements excluding transforms.",
+    "You MUST NOT center align the app container. Do not add .App { text-align: center; }.",
+    "Always use modern button styles with interaction animations and explicit hover/focus text colors.",
+    "NEVER use AI assistant Emoji characters for icons. Use lucide-react.",
+    "Every interaction needs micro-animations - hover states, transitions, entrance animations.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, custom cursors, and loading animations separate good from extraordinary.",
+    "Prioritize using pre-existing components from src/components/ui.",
+    "Use sonner for toasts.",
+    "All interactive and key informational elements MUST include a data-testid attribute for testing."
+  ],
+  "image_urls": [
+    {
+      "url": "https://images.unsplash.com/photo-1516131206008-dd041a9764fd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwcHJlc2VudGF0aW9uJTIwc2xpZGVzfGVufDB8fHx8MTc5MzY1ODY3Nnww&ixlib=rb-4.1.0&q=85",
+      "category": "landing_hero",
+      "description": "Minimalist desk with laptop, used for the hero section of the landing page to signify digital workspace."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1669452431166-03ac947e0981?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwcHJlc2VudGF0aW9uJTIwc2xpZGVzfGVufDB8fHx8MTc5MzY1ODY3Nnww&ixlib=rb-4.1.0&q=85",
+      "category": "abstract_feature",
+      "description": "Overlapping abstract shapes for feature section backgrounds or AI presentation generation concepts."
+    }
+  ]
+}
